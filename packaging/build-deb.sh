@@ -13,7 +13,9 @@ trap 'rm -rf "$T"' EXIT
 D=$T/data/opt/meerevive-n9
 sh "$ROOT/tools/build.sh" "$D" "$VARIANT" >/dev/null
 mkdir -p "$D/bin" "$D/app/qml" "$T/data/usr/share/applications" "$T/data/usr/share/icons/hicolor/80x80/apps" "$T/ctl"
-sh "$ROOT/helper/build.sh" "$D/bin/meerevive-root" >/dev/null
+# use the phone-proven helper binary when present (rebuild only when the C source changes)
+if [ -f "$ROOT/helper/meerevive-root.bin" ]; then cp "$ROOT/helper/meerevive-root.bin" "$D/bin/meerevive-root"
+else sh "$ROOT/helper/build.sh" "$D/bin/meerevive-root" >/dev/null; fi
 # one version number for the whole package: the engine carries the app's version
 sed -i "s/^ENGINE_VERSION=.*/ENGINE_VERSION=$VERSION/" "$D/engine.sh"
 (cd "$D" && find . -type f ! -name md5sums.txt ! -path './bin/*' ! -path './app/*' | sort | xargs md5sum > md5sums.txt)
