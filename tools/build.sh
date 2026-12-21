@@ -40,7 +40,7 @@ meeblocks|deb|$P/meeblocks/dist/meeblocks-n9_0.2.1_armel.deb||MeeBlocks - fallin
 meesnake|deb|$P/meesnake/dist/meesnake-n9_0.2.0_all.deb||MeeSnake - classic snake game|
 meemaze|deb|$P/meemaze/dist/meemaze-n9_0.1.7-@V@_armel.deb||MeeMaze - maze game|
 meeships|deb|$P/meeships/dist/meeships-n9_0.1.5_armel.deb||MeeShips - battleships game|
-meehome|deb|$P/meehome/dist/meehome-n9_0.3.1_armel.deb||MeeHome - smart home control (Shelly, Home Assistant)|
+meehome|deb|$P/meehome/dist/meehome-n9_0.3.2_armel.deb||MeeHome - smart home control (Shelly, Home Assistant)|
 meeds|deb|$P/meeds/dist/meeds-n9_0.2.2_armel.deb||MeeDS - Synology NAS file browser|
 cloudgps-fix|deb|$R/nawigacja/cloudgps-fix/cloudgps-fix_1.1.0_armel.deb|tls|CloudGPS with search and routes (car, foot, bike)|cloudgps
 modrana|deb|$R/nawigacja/modrana/modrana_0.43.4-n9.4_armel.deb|tls|modRana - maps and search||replace

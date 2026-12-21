@@ -32,7 +32,7 @@ meeblocks            MIT                           https://github.com/smyhu/meeb
 meesnake             MIT                           https://github.com/smyhu/meesnake-n9
 meemaze              MIT (smyhu)                   own code
 meeships             MIT                           https://github.com/smyhu/meeships-n9
-meehome              MIT (smyhu)                   own code
+meehome              MIT                           https://github.com/smyhu/meehome-n9
 meeds                MIT                           https://github.com/smyhu/meeds-n9
 forum-qml 0.2.1      GPL-2+ (Anand Bibek) + N9 patch  https://github.com/anandbibek/forum-qml-new
                      patch and build script: third-party/forum-qml (payload/sources)
